@@ -28,7 +28,7 @@ Apart from the ```data/database_final.csv```, we also upload ```data/database_fi
 
 ## Citation
 
-If you use our database, please cite our paper, published as a main conference paper at EMNLP 2026:
+If you use our database, please cite our paper:
 ```
 @inproceedings{graichen-etal-2026-grammar,
     title = "The Grammar of Transformers: A Systematic Review of Interpretability Research on Syntactic Knowledge in Language Models",
