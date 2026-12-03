@@ -4,8 +4,8 @@ This repository contains the database and analysis code accompanying our paper:
 
 **"The Grammar of Transformers: A Systematic Review of Interpretability Research on Syntactic Knowledge in Language Models"**  
 *Authors: Nora Graichen and Iria de-Dios-Flores and Gemma Boleda*  
-Accepted at EMNLP 2026
-[https://arxiv.org/abs/2601.19926]
+Published as a main conference paper at EMNLP 2026
+[https://aclanthology.org/2026.emnlp-main.1679/]
 
 ## Overview
 
@@ -30,14 +30,24 @@ Apart from the ```data/database_final.csv```, we also upload ```data/database_fi
 
 If you use our database, please cite our paper, published as a main conference paper at EMNLP 2026:
 ```
-@misc{graichen:etal:2026,
-      title={The Grammar of Transformers: A Systematic Review of Interpretability Research on Syntactic Knowledge in Language Models}, 
-      author={Nora Graichen and Iria de-Dios-Flores and Gemma Boleda},
-      year={2026},
-      eprint={2601.19926},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2601.19926}, 
+@inproceedings{graichen-etal-2026-grammar,
+    title = "The Grammar of Transformers: A Systematic Review of Interpretability Research on Syntactic Knowledge in Language Models",
+    author = "Graichen, Nora  and
+      de-Dios-Flores, Iria  and
+      Boleda, Gemma",
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Junyi Jessy  and
+      Elliott, Desmond",
+    booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.emnlp-main.1679/",
+    doi = "10.18653/2026.emnlp-main.1679",
+    pages = "38199--38240",
+    ISBN = "979-8-89176-459-0"
 }
 ```
 ## License
